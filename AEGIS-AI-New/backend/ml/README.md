@@ -1,0 +1,3 @@
+Train the report-category classifier from the provided labeled CSV by running `python -m ml.train` from `backend`. This creates `backend/ml/artifacts/classifier.joblib`, a scikit-learn TF-IDF plus logistic-regression pipeline. The checked-in category dataset is synthetic demonstration data; its holdout score is not evidence of real-world performance. Validate with independent human-labeled reports before relying on it operationally. The app retains a clearly identified keyword fallback if the artifact is absent.
+
+To use another labeled dataset, provide a CSV with `text` and `category` columns and run `python -m ml.train path/to/data.csv`. Labels must match the categories in `app/services/ml.py`.

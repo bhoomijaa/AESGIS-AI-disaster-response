@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/aegis.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/ml/artifacts/*.joblib
+!backend/ml/artifacts/classifier.joblib

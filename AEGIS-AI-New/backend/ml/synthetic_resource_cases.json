@@ -1,0 +1,53 @@
+[
+  {
+    "scenario_id": "flood_sector_18",
+    "title": "Synthetic flood scenario — Sector 18",
+    "summary": "Low-lying streets flooded after heavy rain; access is limited and residents need short-term essentials.",
+    "report_text": "Synthetic exercise: flooding affects about 240 people in low-lying blocks. All 240 are assumed to need external water and one meal ration for the initial distribution. About 8 people are injured, 75 are displaced, and 3 are unaccounted for. The planning team specifies 20 medical kits and 8 rescue equipment units.",
+    "severity": 7,
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "impact": {"estimated_affected": 240, "people_needing_water": 240, "meal_recipients": 240, "estimated_injured": 8, "estimated_displaced": 75, "estimated_missing": 3},
+    "requirements": [
+      {"resource": "water", "quantity": 3600, "unit": "litres", "basis": "240 people × 15 litres/person/day × 1 day; Sphere minimum rate; synthetic scenario assumes all affected need external water"},
+      {"resource": "food", "quantity": 240, "unit": "meal rations", "basis": "240 meal recipients × 1 ration for initial distribution; AEGIS demo assumption"},
+      {"resource": "medical kits", "quantity": 20, "unit": "kits", "basis": "Synthetic ground-truth label; kit contents and coverage require local clinical definition"},
+      {"resource": "rescue equipment", "quantity": 8, "unit": "equipment units", "basis": "Synthetic exercise-planner estimate"},
+      {"resource": "shelter supplies", "quantity": 75, "unit": "person packs", "basis": "75 displaced people × 1 person pack; AEGIS demo assumption"}
+    ]
+  },
+  {
+    "scenario_id": "apartment_fire_indirapuram",
+    "title": "Synthetic apartment fire — Indirapuram",
+    "summary": "Multi-floor residential fire with evacuation underway; smoke exposure and temporary shelter are concerns.",
+    "report_text": "Synthetic exercise: an apartment fire affects about 85 residents. All 85 are assumed to need external water and one meal ration for the initial distribution. About 12 people are injured and 42 are displaced. The planning team specifies 24 medical kits and 10 rescue equipment units.",
+    "severity": 9,
+    "latitude": 28.6415,
+    "longitude": 77.37,
+    "impact": {"estimated_affected": 85, "people_needing_water": 85, "meal_recipients": 85, "estimated_injured": 12, "estimated_displaced": 42, "estimated_missing": 0},
+    "requirements": [
+      {"resource": "water", "quantity": 1275, "unit": "litres", "basis": "85 people × 15 litres/person/day × 1 day; Sphere minimum rate; synthetic scenario assumes all affected need external water"},
+      {"resource": "food", "quantity": 85, "unit": "meal rations", "basis": "85 meal recipients × 1 ration for initial distribution; AEGIS demo assumption"},
+      {"resource": "medical kits", "quantity": 24, "unit": "kits", "basis": "Synthetic ground-truth label; kit contents and coverage require local clinical definition"},
+      {"resource": "rescue equipment", "quantity": 10, "unit": "equipment units", "basis": "Synthetic exercise-planner estimate"},
+      {"resource": "shelter supplies", "quantity": 42, "unit": "person packs", "basis": "42 displaced people × 1 person pack; AEGIS demo assumption"}
+    ]
+  },
+  {
+    "scenario_id": "landslide_sector_62",
+    "title": "Synthetic landslide scenario — Sector 62",
+    "summary": "Slope failure has blocked a local road; a small group may be isolated while access is assessed.",
+    "report_text": "Synthetic exercise: a landslide affects about 110 people near a blocked road. All 110 are assumed to need external water and one meal ration for the initial distribution. About 7 people are injured, 35 are displaced, and 4 are unaccounted for. The planning team specifies 18 medical kits and 14 rescue equipment units.",
+    "severity": 8,
+    "latitude": 28.6271,
+    "longitude": 77.3649,
+    "impact": {"estimated_affected": 110, "people_needing_water": 110, "meal_recipients": 110, "estimated_injured": 7, "estimated_displaced": 35, "estimated_missing": 4},
+    "requirements": [
+      {"resource": "water", "quantity": 1650, "unit": "litres", "basis": "110 people × 15 litres/person/day × 1 day; Sphere minimum rate; synthetic scenario assumes all affected need external water"},
+      {"resource": "food", "quantity": 110, "unit": "meal rations", "basis": "110 meal recipients × 1 ration for initial distribution; AEGIS demo assumption"},
+      {"resource": "medical kits", "quantity": 18, "unit": "kits", "basis": "Synthetic ground-truth label; kit contents and coverage require local clinical definition"},
+      {"resource": "rescue equipment", "quantity": 14, "unit": "equipment units", "basis": "Synthetic exercise-planner estimate"},
+      {"resource": "shelter supplies", "quantity": 35, "unit": "person packs", "basis": "35 displaced people × 1 person pack; AEGIS demo assumption"}
+    ]
+  }
+]
